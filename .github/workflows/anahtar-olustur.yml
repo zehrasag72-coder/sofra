@@ -1,0 +1,23 @@
+name: 1 - Imza anahtari olustur (bir kez)
+on: workflow_dispatch
+jobs:
+  keygen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '21' }
+      - name: Anahtar uret
+        run: |
+          PASS=$(openssl rand -hex 12)
+          keytool -genkeypair -v -keystore sofra-upload.jks -alias sofra -keyalg RSA -keysize 2048 -validity 10000 \
+            -storepass "$PASS" -keypass "$PASS" -dname "CN=Sofra, O=Sofra, C=TR"
+          base64 -w0 sofra-upload.jks > keystore.b64
+          printf 'KEYSTORE_PASSWORD=%s\nKEY_ALIAS=sofra\n' "$PASS" > anahtar-bilgileri.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sofra-anahtar-DIKKAT-GIZLI
+          path: |
+            sofra-upload.jks
+            keystore.b64
+            anahtar-bilgileri.txt
+          retention-days: 1
