@@ -1,0 +1,952 @@
+{
+"countries": {
+"tr": {
+"tr": "Türkiye",
+"en": "Türkiye"
+},
+"it": {
+"tr": "İtalya",
+"en": "Italy"
+},
+"fr": {
+"tr": "Fransa",
+"en": "France"
+},
+"es": {
+"tr": "İspanya",
+"en": "Spain"
+},
+"gr": {
+"tr": "Yunanistan",
+"en": "Greece"
+},
+"pl": {
+"tr": "Polonya",
+"en": "Poland"
+},
+"hu": {
+"tr": "Macaristan",
+"en": "Hungary"
+},
+"gb": {
+"tr": "Birleşik Krallık",
+"en": "United Kingdom"
+},
+"de": {
+"tr": "Almanya",
+"en": "Germany"
+},
+"lb": {
+"tr": "Lübnan",
+"en": "Lebanon"
+},
+"ir": {
+"tr": "İran",
+"en": "Iran"
+},
+"ge": {
+"tr": "Gürcistan",
+"en": "Georgia"
+},
+"az": {
+"tr": "Azerbaycan",
+"en": "Azerbaijan"
+},
+"ma": {
+"tr": "Fas",
+"en": "Morocco"
+},
+"eg": {
+"tr": "Mısır",
+"en": "Egypt"
+},
+"et": {
+"tr": "Etiyopya",
+"en": "Ethiopia"
+},
+"ng": {
+"tr": "Nijerya",
+"en": "Nigeria"
+},
+"za": {
+"tr": "Güney Afrika",
+"en": "South Africa"
+},
+"tn": {
+"tr": "Tunus",
+"en": "Tunisia"
+},
+"jp": {
+"tr": "Japonya",
+"en": "Japan"
+},
+"cn": {
+"tr": "Çin",
+"en": "China"
+},
+"th": {
+"tr": "Tayland",
+"en": "Thailand"
+},
+"kr": {
+"tr": "Güney Kore",
+"en": "South Korea"
+},
+"vn": {
+"tr": "Vietnam",
+"en": "Vietnam"
+},
+"id": {
+"tr": "Endonezya",
+"en": "Indonesia"
+},
+"in": {
+"tr": "Hindistan",
+"en": "India"
+},
+"mx": {
+"tr": "Meksika",
+"en": "Mexico"
+},
+"us": {
+"tr": "ABD",
+"en": "United States"
+},
+"br": {
+"tr": "Brezilya",
+"en": "Brazil"
+},
+"pe": {
+"tr": "Peru",
+"en": "Peru"
+},
+"ar": {
+"tr": "Arjantin",
+"en": "Argentina"
+}
+},
+"regions": [
+{
+"k": "tr",
+"n": {
+"tr": "Türkiye",
+"en": "Türkiye"
+},
+"cu": [
+"tr"
+]
+},
+{
+"k": "eu",
+"n": {
+"tr": "Avrupa",
+"en": "Europe"
+},
+"cu": [
+"it",
+"fr",
+"es",
+"gr",
+"pl",
+"hu",
+"gb",
+"de"
+]
+},
+{
+"k": "me",
+"n": {
+"tr": "Orta Doğu & Kafkasya",
+"en": "Middle East & Caucasus"
+},
+"cu": [
+"lb",
+"ir",
+"ge",
+"az"
+]
+},
+{
+"k": "af",
+"n": {
+"tr": "Afrika",
+"en": "Africa"
+},
+"cu": [
+"ma",
+"eg",
+"et",
+"ng",
+"za",
+"tn"
+]
+},
+{
+"k": "as",
+"n": {
+"tr": "Asya",
+"en": "Asia"
+},
+"cu": [
+"jp",
+"cn",
+"th",
+"kr",
+"vn",
+"id",
+"in"
+]
+},
+{
+"k": "am",
+"n": {
+"tr": "Amerika",
+"en": "Americas"
+},
+"cu": [
+"mx",
+"us",
+"br",
+"pe",
+"ar"
+]
+}
+],
+"umami": {
+"src": [
+{
+"n": {
+"tr": "Domates salçası",
+"en": "Tomato paste"
+},
+"lv": 4,
+"note": {
+"tr": "Yağda kavurun, rengi koyulaşsın.",
+"en": "Fry it in oil until it darkens."
+}
+},
+{
+"n": {
+"tr": "Kurutulmuş mantar",
+"en": "Dried mushroom"
+},
+"lv": 5,
+"note": {
+"tr": "Islatma suyunu da kullanın.",
+"en": "Use the soaking liquid too."
+}
+},
+{
+"n": {
+"tr": "Soya sosu",
+"en": "Soy sauce"
+},
+"lv": 5,
+"note": {
+"tr": "Tuz yerine sona ekleyin.",
+"en": "Add near the end instead of salt."
+}
+},
+{
+"n": {
+"tr": "Miso",
+"en": "Miso"
+},
+"lv": 5,
+"note": {
+"tr": "Kaynatmayın; ocaktan alınca karıştırın.",
+"en": "Don't boil; stir in off the heat."
+}
+},
+{
+"n": {
+"tr": "Balık sosu",
+"en": "Fish sauce"
+},
+"lv": 5,
+"note": {
+"tr": "Birkaç damla yeter; balık tadı bırakmaz.",
+"en": "A few drops suffice; it won't taste fishy."
+}
+},
+{
+"n": {
+"tr": "Parmesan / sert peynir",
+"en": "Parmesan / hard cheese"
+},
+"lv": 5,
+"note": {
+"tr": "Kabuğunu çorbaya atın.",
+"en": "Drop the rind into soups."
+}
+},
+{
+"n": {
+"tr": "Karamelize soğan",
+"en": "Caramelized onion"
+},
+"lv": 3,
+"note": {
+"tr": "30 dakikalık sabır tatlı-umami derinliği verir.",
+"en": "Thirty patient minutes give sweet-savory depth."
+}
+},
+{
+"n": {
+"tr": "Kimçi",
+"en": "Kimchi"
+},
+"lv": 4,
+"note": {
+"tr": "Fermantasyon asit ve glutamat verir.",
+"en": "Fermentation delivers acid and glutamate."
+}
+},
+{
+"n": {
+"tr": "Mercimek ve baklagiller",
+"en": "Lentils and legumes"
+},
+"lv": 2,
+"note": {
+"tr": "Etsiz yemeklere gövde katar.",
+"en": "Gives body to meatless dishes."
+}
+},
+{
+"n": {
+"tr": "Olgun domates",
+"en": "Ripe tomato"
+},
+"lv": 3,
+"note": {
+"tr": "Pişirdikçe glutamat artar.",
+"en": "Glutamate rises as it cooks."
+}
+}
+],
+"tips": [
+{
+"t": {
+"tr": "Katmanlandırın",
+"en": "Layer it"
+},
+"d": {
+"tr": "Aynı yemekte farklı umami kaynakları (domates + mantar + peynir) birbirini güçlendirir.",
+"en": "Using several umami sources in one dish (tomato + mushroom + cheese) amplifies the effect."
+}
+},
+{
+"t": {
+"tr": "Glutamat + nükleotid",
+"en": "Glutamate + nucleotides"
+},
+"d": {
+"tr": "Glutamat (domates, peynir, soya) ile nükleotidler (mantar, et, balık) birleşince umami katlanarak artar.",
+"en": "Glutamate (tomato, cheese, soy) paired with nucleotides (mushroom, meat, fish) multiplies umami."
+}
+},
+{
+"t": {
+"tr": "Kızartın",
+"en": "Brown it"
+},
+"d": {
+"tr": "Maillard tepkimesi etin, mantarın ve soğanın tadını derinleştirir; tavayı kalabalık yapmayın.",
+"en": "Maillard browning deepens meat, mushrooms and onion; don't crowd the pan."
+}
+},
+{
+"t": {
+"tr": "Fermente ürünleri sona bırakın",
+"en": "Add fermented items late"
+},
+"d": {
+"tr": "Miso, soya ve balık sosu uzun pişince aromasını kaybeder.",
+"en": "Miso, soy and fish sauce lose aroma with long cooking."
+}
+},
+{
+"t": {
+"tr": "Salçayı kavurun",
+"en": "Fry tomato paste"
+},
+"d": {
+"tr": "Salçayı yağda 2-3 dakika pişirmek ekşiliği alır, umamiyi artırır.",
+"en": "Frying paste 2 to 3 minutes removes raw sourness and boosts umami."
+}
+}
+]
+},
+"balance": [
+{
+"k": "salty",
+"n": {
+"tr": "Çok tuzlu",
+"en": "Too salty"
+},
+"fix": [
+{
+"tr": "Ekşi (limon, sirke) ve tatlı ekleyin.",
+"en": "Add acid (lemon, vinegar) and a little sweetness."
+},
+{
+"tr": "Yağsız sıvı ekleyip seyreltin; patates tuzu çok az çeker.",
+"en": "Dilute with unsalted liquid; potato absorbs little salt."
+},
+{
+"tr": "Yoğurt ya da krema sertliği yumuşatır.",
+"en": "Yogurt or cream softens harshness."
+}
+]
+},
+{
+"k": "sour",
+"n": {
+"tr": "Çok ekşi",
+"en": "Too sour"
+},
+"fix": [
+{
+"tr": "Bir tutam şeker ya da bal ekleyin.",
+"en": "Add a pinch of sugar or honey."
+},
+{
+"tr": "Yağ ya da süt ürünü ekşiliği yuvarlar.",
+"en": "Fat or dairy rounds out the sourness."
+},
+{
+"tr": "Çok ekşi domatesi birkaç dakika daha pişirin.",
+"en": "Cook very sour tomato a few more minutes."
+}
+]
+},
+{
+"k": "bitter",
+"n": {
+"tr": "Çok acı (bitter)",
+"en": "Too bitter"
+},
+"fix": [
+{
+"tr": "Tuz acılığı bastırır; tatlı ve yağ da yardımcı olur.",
+"en": "Salt suppresses bitterness; sweet and fat help too."
+},
+{
+"tr": "Yanmış kısımları kaşıkla ayırın.",
+"en": "Remove scorched bits."
+}
+]
+},
+{
+"k": "sweet",
+"n": {
+"tr": "Çok tatlı",
+"en": "Too sweet"
+},
+"fix": [
+{
+"tr": "Limon suyu ya da sirke ekleyin.",
+"en": "Add lemon juice or vinegar."
+},
+{
+"tr": "Bir tutam tuz tatlıyı dengeler.",
+"en": "A pinch of salt balances sweetness."
+},
+{
+"tr": "Acı baharat ya da biber tatlıyı keser.",
+"en": "Chili or bitter spices cut sweetness."
+}
+]
+},
+{
+"k": "flat",
+"n": {
+"tr": "Yavan / lezzetsiz",
+"en": "Flat or bland"
+},
+"fix": [
+{
+"tr": "Önce tuz, sonra birkaç damla ekşi.",
+"en": "Salt first, then a few drops of acid."
+},
+{
+"tr": "Umami ekleyin: soya, parmesan, salça.",
+"en": "Add umami: soy, parmesan, tomato paste."
+},
+{
+"tr": "Taze ot ve limon kabuğu rendesi canlılık verir.",
+"en": "Fresh herbs and zest bring brightness."
+}
+]
+},
+{
+"k": "spicy",
+"n": {
+"tr": "Çok acı (baharat)",
+"en": "Too spicy"
+},
+"fix": [
+{
+"tr": "Süt ürünleri (yoğurt, krema) kapsaisini yumuşatır.",
+"en": "Dairy (yogurt, cream) tames capsaicin."
+},
+{
+"tr": "Şeker ve ekşi acıyı bastırır.",
+"en": "Sugar and acid soften the heat."
+},
+{
+"tr": "Yemeğin hacmini artırın; pirinç ya da patates ekleyin.",
+"en": "Increase volume; add rice or potato."
+}
+]
+},
+{
+"k": "rich",
+"n": {
+"tr": "Çok yağlı / ağır",
+"en": "Too rich or heavy"
+},
+"fix": [
+{
+"tr": "Limon, sirke ya da turşu gibi ekşi ekleyin.",
+"en": "Add acid such as lemon, vinegar or pickles."
+},
+{
+"tr": "Taze otlar ve çıtır sebze hafiflik katar.",
+"en": "Fresh herbs and crisp vegetables lighten it."
+}
+]
+}
+],
+"subs": [
+{
+"f": {
+"tr": "Tavuk",
+"en": "Chicken"
+},
+"to": {
+"tr": "Nohut, tofu ya da mantar",
+"en": "Chickpeas, tofu or mushrooms"
+},
+"tg": [
+"vegan",
+"missing"
+],
+"n": {
+"tr": "Tofuyu önce kızartın; doku sağlam kalır.",
+"en": "Fry tofu first for a firmer texture."
+}
+},
+{
+"f": {
+"tr": "Dana kıyma",
+"en": "Ground beef"
+},
+"to": {
+"tr": "Yeşil mercimek ya da ezilmiş mantar",
+"en": "Green lentils or minced mushrooms"
+},
+"tg": [
+"vegan",
+"cheap"
+],
+"n": {
+"tr": "Mantarı kuru tavada suyunu bırakana dek pişirin.",
+"en": "Cook mushrooms dry until they release water."
+}
+},
+{
+"f": {
+"tr": "Yumurta (kek, krep)",
+"en": "Egg (baking)"
+},
+"to": {
+"tr": "Muz ya da 3 yemek kaşığı su + 1 yk keten tohumu",
+"en": "Mashed banana or flax egg"
+},
+"tg": [
+"vegan",
+"missing"
+],
+"n": {
+"tr": "Yoğunluğa bağlı; banan tat verir.",
+"en": "Banana adds flavor; flax is neutral."
+}
+},
+{
+"f": {
+"tr": "Süt",
+"en": "Milk"
+},
+"to": {
+"tr": "Yulaf, soya ya da badem sütü",
+"en": "Oat, soy or almond milk"
+},
+"tg": [
+"vegan",
+"missing"
+],
+"n": {
+"tr": "Tatlılarda şekersiz seçin.",
+"en": "Choose unsweetened for savory dishes."
+}
+},
+{
+"f": {
+"tr": "Tereyağı",
+"en": "Butter"
+},
+"to": {
+"tr": "Zeytinyağı ya da bitkisel margarin",
+"en": "Olive oil or plant margarine"
+},
+"tg": [
+"vegan",
+"cheap"
+],
+"n": {
+"tr": "Zeytinyağı kullanırken miktarı %20 azaltın.",
+"en": "Use about 20% less olive oil than butter."
+}
+},
+{
+"f": {
+"tr": "Krema",
+"en": "Cream"
+},
+"to": {
+"tr": "Hindistan cevizi sütü ya da yoğurt",
+"en": "Coconut milk or yogurt"
+},
+"tg": [
+"vegan",
+"cheap"
+],
+"n": {
+"tr": "Yoğurdu ocaktan almadan katın; kesilmesin.",
+"en": "Add yogurt off heat so it won't split."
+}
+},
+{
+"f": {
+"tr": "Peynir (sert)",
+"en": "Hard cheese"
+},
+"to": {
+"tr": "Besin mayası ya da miso",
+"en": "Nutritional yeast or miso"
+},
+"tg": [
+"vegan",
+"missing"
+],
+"n": {
+"tr": "Umami verir; tuzu azaltın.",
+"en": "Gives umami; reduce salt."
+}
+},
+{
+"f": {
+"tr": "Mascarpone",
+"en": "Mascarpone"
+},
+"to": {
+"tr": "Krem peynir + biraz krema",
+"en": "Cream cheese plus cream"
+},
+"tg": [
+"missing",
+"cheap"
+],
+"n": {
+"tr": "Tiramisu için işe yarar.",
+"en": "Works well for tiramisu."
+}
+},
+{
+"f": {
+"tr": "Balık sosu",
+"en": "Fish sauce"
+},
+"to": {
+"tr": "Soya sosu + bir damla limon",
+"en": "Soy sauce plus a drop of lime"
+},
+"tg": [
+"vegan",
+"missing"
+],
+"n": {
+"tr": "Daha az derin ama tuzlu umami verir.",
+"en": "Less deep but still salty-umami."
+}
+},
+{
+"f": {
+"tr": "Soya sosu",
+"en": "Soy sauce"
+},
+"to": {
+"tr": "Tuz + miso ya da Worcestershire",
+"en": "Salt plus miso"
+},
+"tg": [
+"missing"
+],
+"n": {
+"tr": "Miso'yu sıcak suda açın.",
+"en": "Dissolve miso in warm water."
+}
+},
+{
+"f": {
+"tr": "Gochujang",
+"en": "Gochujang"
+},
+"to": {
+"tr": "Salça + acı pul biber + bal",
+"en": "Tomato paste, chili flakes and honey"
+},
+"tg": [
+"missing",
+"cheap"
+],
+"n": {
+"tr": "Tatlı-acı dengeyi tadarak ayarlayın.",
+"en": "Adjust the sweet-heat balance by taste."
+}
+},
+{
+"f": {
+"tr": "Hindistan cevizi sütü",
+"en": "Coconut milk"
+},
+"to": {
+"tr": "Süt + biraz tereyağı ya da yoğurt",
+"en": "Milk plus butter, or yogurt"
+},
+"tg": [
+"cheap",
+"missing"
+],
+"n": {
+"tr": "Tatlarda aroma farkı olur.",
+"en": "Aroma will differ in curries."
+}
+},
+{
+"f": {
+"tr": "Mantar",
+"en": "Mushroom"
+},
+"to": {
+"tr": "Patlıcan ya da kabak",
+"en": "Eggplant or zucchini"
+},
+"tg": [
+"cheap",
+"missing"
+],
+"n": {
+"tr": "Daha az umami; soya ekleyin.",
+"en": "Less umami; add a splash of soy."
+}
+},
+{
+"f": {
+"tr": "Dana eti",
+"en": "Beef"
+},
+"to": {
+"tr": "Tavuk but ya da mercimek",
+"en": "Chicken thigh or lentils"
+},
+"tg": [
+"cheap"
+],
+"n": {
+"tr": "Süre kısalır; baharatı artırın.",
+"en": "Cooking time is shorter; add more spice."
+}
+},
+{
+"f": {
+"tr": "Somon",
+"en": "Salmon"
+},
+"to": {
+"tr": "Uskumru ya da hamsi",
+"en": "Mackerel or sardines"
+},
+"tg": [
+"cheap"
+],
+"n": {
+"tr": "Yağlı balık benzer omega-3 verir.",
+"en": "Oily fish gives similar omega-3."
+}
+},
+{
+"f": {
+"tr": "Badem / ceviz",
+"en": "Almond or walnut"
+},
+"to": {
+"tr": "Ay çekirdeği ya da yer fıstığı",
+"en": "Sunflower seeds or peanuts"
+},
+"tg": [
+"cheap",
+"missing"
+],
+"n": {
+"tr": "Kavurarak aromayı artırın.",
+"en": "Toast to boost aroma."
+}
+},
+{
+"f": {
+"tr": "Bal",
+"en": "Honey"
+},
+"to": {
+"tr": "Şeker şurubu ya da akçaağaç",
+"en": "Sugar syrup or maple"
+},
+"tg": [
+"vegan",
+"cheap"
+],
+"n": {
+"tr": "Vegan için şurup kullanın.",
+"en": "Use syrup to stay vegan."
+}
+},
+{
+"f": {
+"tr": "Yoğurt",
+"en": "Yogurt"
+},
+"to": {
+"tr": "Soya yoğurdu ya da süt + limon",
+"en": "Soy yogurt or milk with lemon"
+},
+"tg": [
+"vegan",
+"missing"
+],
+"n": {
+"tr": "Isıtılacaksa nişasta ekleyin.",
+"en": "Add starch if heating."
+}
+},
+{
+"f": {
+"tr": "Pirinç",
+"en": "Rice"
+},
+"to": {
+"tr": "Bulgur ya da kinoa",
+"en": "Bulgur or quinoa"
+},
+"tg": [
+"cheap",
+"missing"
+],
+"n": {
+"tr": "Bulgurun su oranı 2:1 civarıdır.",
+"en": "Bulgur uses about 2 parts water."
+}
+},
+{
+"f": {
+"tr": "Makarna",
+"en": "Pasta"
+},
+"to": {
+"tr": "Bulgur ya da ince şehriye",
+"en": "Bulgur or thin vermicelli"
+},
+"tg": [
+"cheap",
+"missing"
+],
+"n": {
+"tr": "Sosla birlikte yemek tadı sağlar.",
+"en": "Pair with the same sauce."
+}
+},
+{
+"f": {
+"tr": "Taze otlar",
+"en": "Fresh herbs"
+},
+"to": {
+"tr": "Kuru otlar (1/3 miktar)",
+"en": "Dried herbs (one third amount)"
+},
+"tg": [
+"missing",
+"cheap"
+],
+"n": {
+"tr": "Yemeğin başında ekleyin.",
+"en": "Add at the start of cooking."
+}
+},
+{
+"f": {
+"tr": "Limon",
+"en": "Lemon"
+},
+"to": {
+"tr": "Sirke ya da portakal suyu",
+"en": "Vinegar or orange juice"
+},
+"tg": [
+"missing",
+"cheap"
+],
+"n": {
+"tr": "Sirke daha güçlüdür; azar azar ekleyin.",
+"en": "Vinegar is stronger; add gradually."
+}
+},
+{
+"f": {
+"tr": "Maya",
+"en": "Yeast"
+},
+"to": {
+"tr": "Kabartma tozu",
+"en": "Baking powder"
+},
+"tg": [
+"missing"
+],
+"n": {
+"tr": "Hamur bekletmeye gerek kalmaz.",
+"en": "No rising time needed."
+}
+},
+{
+"f": {
+"tr": "Yoğunlaştırılmış süt",
+"en": "Condensed milk"
+},
+"to": {
+"tr": "Süt + şeker ocakta kaynatılıp koyulaştırılır",
+"en": "Milk and sugar reduced on the stove"
+},
+"tg": [
+"missing",
+"cheap"
+],
+"n": {
+"tr": "Yaklaşık yarıya inene dek kaynatın.",
+"en": "Reduce to about half the volume."
+}
+}
+]
+}

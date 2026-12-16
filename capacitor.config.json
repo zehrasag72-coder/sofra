@@ -1,0 +1,7 @@
+{
+  "appId": "com.sofra.menuplanlayici",
+  "appName": "Sofra",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "android": { "allowMixedContent": false }
+}

@@ -1,0 +1,410 @@
+{
+"saute": {
+"tr": "Soteleme",
+"en": "Sauté",
+"d": {
+"tr": "Az yağda orta-yüksek ateşte sebze ya da küçük parçaları sık sık çevirerek pişirmek.",
+"en": "Cooking small pieces in a little fat over medium-high heat, tossing often."
+},
+"tip": {
+"tr": "Tavayı kalabalık doldurmayın; yoksa malzeme kızarmaz, haşlanır.",
+"en": "Don't crowd the pan, or food steams instead of browning."
+},
+"sci": {
+"tr": "Yüzey 150 °C'yi geçince şekerler ve amino asitler tepkimeye girer; tat derinleşir.",
+"en": "Once the surface passes about 150 C, sugars and amino acids react and flavor deepens."
+},
+"heat": 3
+},
+"sear": {
+"tr": "Mühürleme",
+"en": "Searing",
+"d": {
+"tr": "Eti çok sıcak tavada kısa sürede koyu kahverengi bir kabuk oluşturana kadar pişirmek.",
+"en": "Browning meat in a very hot pan until a dark crust forms."
+},
+"tip": {
+"tr": "Eti tavaya koymadan önce kağıt havluyla kurulayın; nem kabuğu engeller.",
+"en": "Pat meat dry before it hits the pan; moisture blocks the crust."
+},
+"sci": {
+"tr": "Maillard tepkimesi yüzlerce yeni aroma molekülü üretir; mühürleme etin suyunu hapsetmez ama lezzet katar.",
+"en": "The Maillard reaction creates hundreds of new aroma compounds; searing adds flavor rather than sealing in juice."
+},
+"heat": 4
+},
+"braise": {
+"tr": "Güveç / Braise",
+"en": "Braising",
+"d": {
+"tr": "Önce kızartıp sonra az sıvıyla kapalı kapta yavaş pişirmek.",
+"en": "Browning first, then cooking slowly in a little liquid in a covered pot."
+},
+"tip": {
+"tr": "Sıvı malzemenin yarısını geçmesin; sos yoğunlaşsın.",
+"en": "Keep liquid to about halfway up so the sauce concentrates."
+},
+"sci": {
+"tr": "Kolajen 70 °C üstünde jelatine döner; sert parçalar yumuşar ve sos kıvam alır.",
+"en": "Collagen turns to gelatin above about 70 C, making tough cuts tender and the sauce silky."
+},
+"heat": 2
+},
+"simmer": {
+"tr": "Kısık ateşte kaynatma",
+"en": "Simmering",
+"d": {
+"tr": "Sıvıyı kabarcıklar zar zor yükselirken, kaynama noktasının hemen altında pişirmek.",
+"en": "Cooking in liquid just below boiling, with only gentle bubbles."
+},
+"tip": {
+"tr": "Sert kaynama baklagilleri patlatır ve eti sertleştirir.",
+"en": "A hard boil bursts beans and toughens meat."
+},
+"sci": {
+"tr": "85–95 °C, nişasta ve proteinleri nazikçe yumuşatır, dış yüzeyi parçalamaz.",
+"en": "At 85–95 C starches and proteins soften gently without tearing the food apart."
+},
+"heat": 2
+},
+"reduce": {
+"tr": "Koyulaştırma (reduction)",
+"en": "Reduction",
+"d": {
+"tr": "Sıvıyı açık kapta buharlaştırarak yoğunlaştırmak.",
+"en": "Boiling liquid in an open pan to concentrate it."
+},
+"tip": {
+"tr": "Tuzu sonda ayarlayın; azalan sıvıda tuz da yoğunlaşır.",
+"en": "Salt at the end; salt concentrates as liquid reduces."
+},
+"sci": {
+"tr": "Su buharlaşınca tat ve umami molekülleri yoğunlaşır, sos kıvam kazanır.",
+"en": "As water evaporates, flavor and umami compounds concentrate and the sauce thickens."
+},
+"heat": 3
+},
+"deglaze": {
+"tr": "Tava dibini çözme",
+"en": "Deglazing",
+"d": {
+"tr": "Kızartma sonrası tavanın dibindeki kahverengi tortuyu sıvıyla çözmek.",
+"en": "Loosening the browned bits from a pan with liquid."
+},
+"tip": {
+"tr": "Sıcak su bile işe yarar; sirke ya da limon ekşilik ekler.",
+"en": "Even hot water works; vinegar or lemon adds acidity."
+},
+"sci": {
+"tr": "Tava dibindeki kahverengi tortu yoğun Maillard ürünüdür; çözülünce sosa geçer.",
+"en": "The browned residue is concentrated Maillard product that dissolves into the sauce."
+},
+"heat": 3
+},
+"blanch": {
+"tr": "Haşlayıp soğutma",
+"en": "Blanching",
+"d": {
+"tr": "Sebzeyi kaynar suda kısaca pişirip hemen buzlu suya almak.",
+"en": "Briefly boiling vegetables and chilling them at once in ice water."
+},
+"tip": {
+"tr": "Suyu tuzlu tutun; sebze rengi canlı kalır.",
+"en": "Salt the water well to keep colors vivid."
+},
+"sci": {
+"tr": "Isı enzimleri durdurur; hızlı soğutma klorofil kaybını önler.",
+"en": "Heat stops enzymes and fast cooling prevents chlorophyll loss."
+},
+"heat": 2
+},
+"steam": {
+"tr": "Buharda pişirme",
+"en": "Steaming",
+"d": {
+"tr": "Yiyeceği suyun üstünde, buharla pişirmek.",
+"en": "Cooking food above boiling water, in its steam."
+},
+"tip": {
+"tr": "Kapağı sık açmayın; buhar kaçar.",
+"en": "Keep the lid on; steam escapes when you peek."
+},
+"sci": {
+"tr": "Buhar 100 °C'de yoğuşurken çok ısı verir; besin ve su içinde yitmez.",
+"en": "Steam condenses at 100 C and releases a lot of heat, with little nutrient loss to water."
+},
+"heat": 2
+},
+"poach": {
+"tr": "Haşlama (poach)",
+"en": "Poaching",
+"d": {
+"tr": "Yiyeceği 70–80 °C'lik hafif sıcak sıvıda nazikçe pişirmek.",
+"en": "Gently cooking food in liquid at about 70 to 80 C."
+},
+"tip": {
+"tr": "Su titreşsin ama kabarcık çıkmasın.",
+"en": "The water should shimmer, not bubble."
+},
+"sci": {
+"tr": "Düşük sıcaklık proteinleri yavaş pıhtılaştırır, doku yumuşak kalır.",
+"en": "Low heat sets proteins slowly, keeping the texture tender."
+},
+"heat": 1
+},
+"roast": {
+"tr": "Fırında kavurma",
+"en": "Roasting",
+"d": {
+"tr": "Kuru, yüksek sıcaklıkta fırında pişirip yüzeyi kızartmak.",
+"en": "Cooking with dry high heat in the oven to brown the surface."
+},
+"tip": {
+"tr": "Fırın tepsisini kalabalık yapmayın; sebzeler kızarsın.",
+"en": "Don't crowd the tray so vegetables brown instead of steam."
+},
+"sci": {
+"tr": "Yüzeyin nemi uçunca karamelizasyon ve Maillard başlar.",
+"en": "Once surface moisture evaporates, caramelization and Maillard reactions begin."
+},
+"heat": 4
+},
+"grill": {
+"tr": "Izgara",
+"en": "Grilling",
+"d": {
+"tr": "Doğrudan, yüksek ışınımlı ısıyla pişirmek.",
+"en": "Cooking directly over intense radiant heat."
+},
+"tip": {
+"tr": "Önce ısıtın; yapışmayı önlemek için ızgarayı yağlayın.",
+"en": "Preheat well and oil the grate to prevent sticking."
+},
+"sci": {
+"tr": "Yüksek yüzey sıcaklığı hızlı kabuk ve dumanlı aroma verir.",
+"en": "High surface heat gives a fast crust and smoky aroma."
+},
+"heat": 5
+},
+"stirfry": {
+"tr": "Wok / Hızlı çevirme",
+"en": "Stir-frying",
+"d": {
+"tr": "Çok yüksek ateşte küçük parçaları hızla çevirerek pişirmek.",
+"en": "Cooking small pieces fast over very high heat while tossing."
+},
+"tip": {
+"tr": "Malzemeleri önceden doğrayın; pişirme dakikalar sürer.",
+"en": "Prep everything first; cooking takes only minutes."
+},
+"sci": {
+"tr": "Hızlı, çok sıcak pişirme sebzenin çıtırlığını ve 'wok hei' aromasını korur.",
+"en": "Fast, very hot cooking keeps vegetables crisp and creates the 'wok hei' aroma."
+},
+"heat": 5
+},
+"deepfry": {
+"tr": "Derin yağda kızartma",
+"en": "Deep-frying",
+"d": {
+"tr": "Yiyeceği 170–190 °C yağda tamamen batırarak pişirmek.",
+"en": "Cooking submerged in 170 to 190 C oil."
+},
+"tip": {
+"tr": "Yağ yeterince sıcak olmazsa yiyecek yağı emer.",
+"en": "If oil isn't hot enough, food soaks it up."
+},
+"sci": {
+"tr": "Yüzeyden çıkan buhar yağın girmesini engeller; hızlı ve çıtır kabuk oluşur.",
+"en": "Escaping steam keeps oil out, giving a fast crisp crust."
+},
+"heat": 5
+},
+"panfry": {
+"tr": "Tavada kızartma",
+"en": "Pan-frying",
+"d": {
+"tr": "Orta ateşte biraz yağla yüzeyi kızartmak.",
+"en": "Browning food in a modest layer of fat over medium heat."
+},
+"tip": {
+"tr": "Çevirmek için yüzey kahverengi olup kendiliğinden ayrılana dek bekleyin.",
+"en": "Wait to flip until it releases on its own."
+},
+"sci": {
+"tr": "Yağ ısıyı tava ile yiyecek arasında eşit iletir.",
+"en": "Fat conducts heat evenly between pan and food."
+},
+"heat": 4
+},
+"bake": {
+"tr": "Fırında pişirme",
+"en": "Baking",
+"d": {
+"tr": "Kapalı fırında kuru ısıyla pişirmek.",
+"en": "Cooking with dry heat in an enclosed oven."
+},
+"tip": {
+"tr": "Fırını önceden ısıtın; hamurlar için sıcaklık kritik.",
+"en": "Preheat; temperature is critical for doughs and cakes."
+},
+"sci": {
+"tr": "Nişasta jelatinleşir, proteinler pıhtılaşır, gazlar genleşip kabartır.",
+"en": "Starch gelatinizes, proteins set and gases expand to lift the batter."
+},
+"heat": 3
+},
+"caramelize": {
+"tr": "Karamelizasyon",
+"en": "Caramelizing",
+"d": {
+"tr": "Şekerleri ya da sebze şekerlerini kahverengileşene kadar ısıtmak.",
+"en": "Heating sugars, or the sugars in vegetables, until they brown."
+},
+"tip": {
+"tr": "Soğan karamelizasyonu 30+ dakika sürer; sabırlı olun.",
+"en": "Caramelizing onions takes 30+ minutes; be patient."
+},
+"sci": {
+"tr": "Şekerler 160 °C'nin üstünde parçalanıp yüzlerce tatlı, acımsı aroma verir.",
+"en": "Above about 160 C sugars break down into hundreds of sweet and slightly bitter aromas."
+},
+"heat": 4
+},
+"bloom": {
+"tr": "Baharat çiçeklendirme",
+"en": "Blooming spices",
+"d": {
+"tr": "Baharatları sıcak yağda kısaca çevirerek aromalarını açmak.",
+"en": "Frying spices briefly in hot fat to release their aroma."
+},
+"tip": {
+"tr": "Yanmaması için 30 saniyeyi geçmeyin.",
+"en": "Keep to about 30 seconds so they don't burn."
+},
+"sci": {
+"tr": "Aroma molekülleri yağda çözünür; yağ onları yemeğe taşır.",
+"en": "Many aroma compounds are fat-soluble; the oil carries them through the dish."
+},
+"heat": 3
+},
+"toast": {
+"tr": "Kavurma (kuru)",
+"en": "Toasting",
+"d": {
+"tr": "Kuru tavada ya da fırında kuruyemiş, tahıl ya da baharatı kavurmak.",
+"en": "Dry-heating nuts, grains or spices in a pan or oven."
+},
+"tip": {
+"tr": "Kokusu çıkınca hemen alın.",
+"en": "Pull them as soon as they smell fragrant."
+},
+"sci": {
+"tr": "Kuru ısı Maillard ve yağ aromalarını açığa çıkarır.",
+"en": "Dry heat triggers Maillard and releases oil-based aromas."
+},
+"heat": 3
+},
+"marinate": {
+"tr": "Marine etme",
+"en": "Marinating",
+"d": {
+"tr": "Yiyeceği tuz, asit ya da yağlı karışımda bekletmek.",
+"en": "Soaking food in a salty, acidic or oily mixture."
+},
+"tip": {
+"tr": "Asit uzun sürerse eti pütürleştirir; 2 saati geçmeyin.",
+"en": "Long acid exposure mushes meat; keep under 2 hours."
+},
+"sci": {
+"tr": "Tuz proteinleri gevşetip nem tutmayı artırır, asit yüzeyi yumuşatır.",
+"en": "Salt loosens proteins to hold more moisture and acid softens the surface."
+},
+"heat": 1
+},
+"ferment": {
+"tr": "Fermantasyon",
+"en": "Fermenting",
+"d": {
+"tr": "Mikroorganizmalarla besini dönüştürüp ekşi, umami zenginliği kazandırmak.",
+"en": "Using microbes to transform food into sour, umami-rich flavors."
+},
+"tip": {
+"tr": "Kimçi, miso, yoğurt gibi hazır ürünleri sona ekleyin.",
+"en": "Add ready-made kimchi, miso or yogurt near the end."
+},
+"sci": {
+"tr": "Mikroplar proteinleri serbest glutamata ve asitlere böler; umami artar.",
+"en": "Microbes break proteins into free glutamate and acids, raising umami."
+},
+"heat": 0
+},
+"emulsify": {
+"tr": "Emülsiyon",
+"en": "Emulsifying",
+"d": {
+"tr": "Yağ ve su gibi karışmayanları kararlı bir sosta birleştirmek.",
+"en": "Combining oil and water into a stable sauce."
+},
+"tip": {
+"tr": "Yağı ince ince ekleyin; hardal ya da yumurta sarısı yardımcı olur.",
+"en": "Add oil in a thin stream; mustard or yolk helps."
+},
+"sci": {
+"tr": "Lesitin ve hardal gibi aracılar yağ damlacıklarını suda asılı tutar.",
+"en": "Emulsifiers like lecithin and mustard keep oil droplets suspended in water."
+},
+"heat": 0
+},
+"whisk": {
+"tr": "Çırpma",
+"en": "Whisking",
+"d": {
+"tr": "Hava katmak ya da pürüzsüz karışım için çabuk karıştırmak.",
+"en": "Beating quickly to add air or make a smooth mixture."
+},
+"tip": {
+"tr": "Beyazlarda kabın yağsız olmasına dikkat edin.",
+"en": "For whites, make sure the bowl is grease-free."
+},
+"sci": {
+"tr": "Çırpılan proteinler hava kabarcıklarını çevreleyip köpük oluşturur.",
+"en": "Beaten proteins wrap around air bubbles to form foam."
+},
+"heat": 0
+},
+"knead": {
+"tr": "Yoğurma",
+"en": "Kneading",
+"d": {
+"tr": "Hamuru çekip katlayarak gluten ağı geliştirmek.",
+"en": "Stretching and folding dough to build gluten."
+},
+"tip": {
+"tr": "Yoğurdukça hamur dinlenmeye ihtiyaç duyar; 20 dakika bekletin.",
+"en": "Dough needs rest after kneading; give it 20 minutes."
+},
+"sci": {
+"tr": "Gluten proteinleri hizalanıp elastik ağ oluşturur.",
+"en": "Gluten proteins align into an elastic network."
+},
+"heat": 0
+},
+"slowcook": {
+"tr": "Uzun, kısık pişirme",
+"en": "Slow cooking",
+"d": {
+"tr": "Çok düşük ısıda uzun sürede pişirmek.",
+"en": "Cooking at very low heat for a long time."
+},
+"tip": {
+"tr": "Kapağı kapalı tutun; nem kaybı olmasın.",
+"en": "Keep covered to hold in moisture."
+},
+"sci": {
+"tr": "Düşük ısı sertliği yavaşça çözer; aroma derinleşir.",
+"en": "Low heat slowly breaks down toughness while flavors deepen."
+},
+"heat": 1
+}
+}
