@@ -1,0 +1,76 @@
+name: 2 - Android AAB derle
+on: workflow_dispatch
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '24' }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '21' }
+      - run: npm install
+      - run: npx cap add android
+      - name: AdMob ayarlari
+        env:
+          ADMOB_APP_ID: ${{ vars.ADMOB_APP_ID }}
+          ADMOB_BANNER_ID: ${{ vars.ADMOB_BANNER_ID }}
+        run: |
+          python3 - <<'PY'
+          import os,re
+          TEST_APP='ca-app-pub-3940256099942544~3347511713'
+          TEST_BANNER='ca-app-pub-3940256099942544/6300978111'
+          app=os.environ.get('ADMOB_APP_ID','').strip(); ban=os.environ.get('ADMOB_BANNER_ID','').strip()
+          real = bool(app and ban)
+          if not real: app=TEST_APP; print('UYARI: ADMOB_APP_ID/ADMOB_BANNER_ID yok, TEST reklamlariyla derleniyor (gelir getirmez).')
+          sx='android/app/src/main/res/values/strings.xml'; t=open(sx).read()
+          if 'admob_app_id' not in t:
+              t=t.replace('</resources>','    <string name="admob_app_id">'+app+'</string>\n</resources>'); open(sx,'w').write(t)
+          mf='android/app/src/main/AndroidManifest.xml'; m=open(mf).read()
+          if 'APPLICATION_ID' not in m:
+              m=m.replace('</application>','    <meta-data android:name="com.google.android.gms.ads.APPLICATION_ID" android:value="@string/admob_app_id"/>\n    </application>',1); open(mf,'w').write(m)
+          if real:
+              ix='www/index.html'; h=open(ix,encoding='utf-8').read()
+              assert TEST_BANNER in h and 'testing:true' in h
+              h=h.replace(TEST_BANNER,ban,1).replace('testing:true','testing:false',1); open(ix,'w',encoding='utf-8').write(h)
+              print('Gercek reklam kimlikleri kullaniliyor.')
+          PY
+      - name: Ikonlari uret
+        run: npx capacitor-assets generate --android --iconBackgroundColor '#BF431B' --iconBackgroundColorDark '#BF431B'
+      - name: Hedef API 36 ve surum
+        run: |
+          python3 - <<'PY'
+          import re,os
+          p='android/variables.gradle'; s=open(p).read()
+          for k in ('compileSdkVersion','targetSdkVersion'):
+              m=re.search(k+r'\s*=\s*(\d+)',s)
+              if m and int(m.group(1))<36: s=s.replace(m.group(0),k+' = 36')
+          open(p,'w').write(s)
+          g='android/app/build.gradle'; t=open(g).read()
+          t=re.sub(r'versionCode\s+\d+','versionCode '+os.environ['GITHUB_RUN_NUMBER'],t)
+          t=re.sub(r'versionName\s+"[^"]*"','versionName "1.0.'+os.environ['GITHUB_RUN_NUMBER']+'"',t)
+          open(g,'w').write(t)
+          PY
+          grep -n "SdkVersion" android/variables.gradle
+      - run: npx cap sync android
+      - name: Imzali AAB
+        env:
+          KS: ${{ secrets.KEYSTORE_BASE64 }}
+          PW: ${{ secrets.KEYSTORE_PASSWORD }}
+        run: |
+          cd android
+          if [ -n "$KS" ]; then
+            echo "$KS" | base64 -d > "$RUNNER_TEMP/up.jks"
+            ./gradlew bundleRelease \
+              -Pandroid.injected.signing.store.file="$RUNNER_TEMP/up.jks" \
+              -Pandroid.injected.signing.store.password="$PW" \
+              -Pandroid.injected.signing.key.alias=sofra \
+              -Pandroid.injected.signing.key.password="$PW"
+          else
+            echo "KEYSTORE_BASE64 secret yok: imzasiz derleniyor (Play'e yuklenemez)."
+            ./gradlew bundleRelease
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sofra-aab
+          path: android/app/build/outputs/bundle/release/*.aab
